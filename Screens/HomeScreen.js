@@ -25,6 +25,7 @@ const isHomeUrl = url => normalizeUrl(url) === HOME_URL;
 const HomeScreen = () => {
   const webViewRef = useRef(null);
   const canGoBackRef = useRef(false);
+  
   const currentUrlRef = useRef(SITE_URL);
   const isExitPromptOpenRef = useRef(false);
 
